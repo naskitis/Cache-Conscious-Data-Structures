@@ -1,3 +1,23 @@
+===================================================================================
+DEPRECATED — Superseded by HAT-trie NG
+
+This repository contains the original academic Array Hash implementation.
+It is no longer actively maintained and has been superseded by HAT-trie NG
+(specifically, the Array Hash NG implementation included in that repository).
+
+HAT-trie NG is a modern, production-oriented implementation with 64-bit payloads,
+insert/search/update/delete operations, multi-language bindings, and extensive
+empirical benchmarks against Adaptive Radix Trees (ART).
+
+For new projects and ongoing development, please use HAT-trie NG instead.
+
+Project repository:
+https://github.com/naskitis/HAT-trie-NG
+
+===================================================================================
+
+
+
 Refereed Cache-Conscious String Data Structures for Strings
 
 This is the complete readme file for my memory-resident string
